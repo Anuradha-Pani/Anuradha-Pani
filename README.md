@@ -12,4 +12,6 @@ First and corresponding author. Accepted as a poster (P08) in the ISEC 2027 Stud
 
 PropFuzz rewards a test input for each step it moves a planted fault towards the program's output, and uses a bandit to decide which part of the program to fuzz next. The project page has the architecture, prototype code and pilot results.
 
+**[View the poster (PDF)](https://github.com/Anuradha-Pani/PropFuzz/blob/main/docs/PropFuzz_poster_A1.pdf)**
+
 [![PropFuzz architecture](https://raw.githubusercontent.com/Anuradha-Pani/PropFuzz/main/docs/PropFuzz_architecture.png)](https://github.com/Anuradha-Pani/PropFuzz)
